@@ -1,0 +1,87 @@
+{
+"01_Hello": [
+	{
+		"chinese" : "你",
+		"numbered_pinyin" : "ni3",
+		"pinyin" : "nǐ",
+		"english" : "you",
+		"part_of_speech" : "pronoun"
+	},
+	{
+		"chinese" : "我",
+		"numbered_pinyin" : "wo3",
+		"pinyin" : "wǒ",
+		"english" : "I;me",
+		"part_of_speech" : "pronoun"
+	},
+	{
+		"chinese" : "是",
+		"numbered_pinyin" : "shi4",
+		"pinyin" : "shì",
+		"english" : "to be",
+		"part_of_speech" : "verb"
+	},
+	{
+		"chinese" : "你好",
+		"numbered_pinyin" : "ni3hao3",
+		"pinyin" : "nǐhǎo",
+		"english" : "hello",
+		"part_of_speech" : "common phrase"
+	},
+	{
+		"chinese" : "再见",
+		"numbered_pinyin" : "zai4jian4",
+		"pinyin" : "zàijiàn",
+		"english" : "goodbye;see you again",
+		"part_of_speech" : "verb;polite expression"
+	},
+	{
+		"chinese" : "不",
+		"numbered_pinyin" : "bu4",
+		"pinyin" : "bù",
+		"english" : "not",
+		"part_of_speech" : "adverb"
+	},
+	{
+		"chinese" : "他",
+		"numbered_pinyin" : "ta1",
+		"pinyin" : "tā",
+		"english" : "he;him;his",
+		"part_of_speech" : "pronoun"
+	},
+	{
+		"chinese" : "中国",
+		"numbered_pinyin" : "zhong1guo2",
+		"pinyin" : "zhōngguó",
+		"english" : "China",
+		"part_of_speech" : "noun"
+	},
+	{
+		"chinese" : "美国",
+		"numbered_pinyin" : "mei3guo2",
+		"pinyin" : "měiguó",
+		"english" : "America",
+		"part_of_speech" : "noun"
+	},
+	{
+		"chinese" : "人",
+		"numbered_pinyin" : "ren2",
+		"pinyin" : "rén",
+		"english" : "human being;person;people",
+		"part_of_speech" : "noun"
+	},
+	{
+		"chinese" : "吗",
+		"numbered_pinyin" : "ma0",
+		"pinyin" : "ma",
+		"english" : "yes-no questions",
+		"part_of_speech" : "auxiliary"
+	},
+	{
+		"chinese" : "她",
+		"numbered_pinyin" : "ta1",
+		"pinyin" : "tā",
+		"english" : "she;her",
+		"part_of_speech" : "pronoun"
+	}
+]}

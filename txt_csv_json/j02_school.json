@@ -1,0 +1,66 @@
+{
+"02_school": [
+	{
+		"chinese" : "们",
+		"numbered_pinyin" : "men0",
+		"pinyin" : "men",
+		"english" : "plural maker for people",
+		"part_of_speech" : "affix"
+	},
+	{
+		"chinese" : "说",
+		"numbered_pinyin" : "shuo1",
+		"pinyin" : "shuō",
+		"english" : "speak;talk;say",
+		"part_of_speech" : "verb"
+	},
+	{
+		"chinese" : "汉语",
+		"numbered_pinyin" : "han4yu3",
+		"pinyin" : "hànyǔ",
+		"english" : "Chinese (language",
+		"part_of_speech" : "noun"
+	},
+	{
+		"chinese" : "英语",
+		"numbered_pinyin" : "ying1yu3",
+		"pinyin" : "yīngyǔ",
+		"english" : "English (language)",
+		"part_of_speech" : "noun"
+	},
+	{
+		"chinese" : "都",
+		"numbered_pinyin" : "dou1",
+		"pinyin" : "dōu",
+		"english" : "both;all",
+		"part_of_speech" : "adverb"
+	},
+	{
+		"chinese" : "学",
+		"numbered_pinyin" : "xue2",
+		"pinyin" : "xué",
+		"english" : "study;learn",
+		"part_of_speech" : "verb"
+	},
+	{
+		"chinese" : "也",
+		"numbered_pinyin" : "ye3",
+		"pinyin" : "yě",
+		"english" : "also;too",
+		"part_of_speech" : "adverb"
+	},
+	{
+		"chinese" : "写",
+		"numbered_pinyin" : "xie3",
+		"pinyin" : "xiě",
+		"english" : "write",
+		"part_of_speech" : "verb"
+	},
+	{
+		"chinese" : "汉字",
+		"numbered_pinyin" : "han4zi4",
+		"pinyin" : "hànzì",
+		"english" : "Chinese character",
+		"part_of_speech" : "noun"
+	}
+]}

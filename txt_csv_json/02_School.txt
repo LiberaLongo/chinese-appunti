@@ -3,46 +3,103 @@ school
 
 Pagina 2
 school1
-个门 men plural marker for people
-i 党 shuō to speak;to say汉 i 吾 hinyǔ Chinese(lagisge）英之吾 yīngyǔ English(language）者乃 do u both;all学 xvé to study i to learn也 yě also;too写 xiě to write汝字 hinzi Chinese character
+们 men plural marker for people
+说 shuō to speak;to say
+汉语 hànyǔ Chinese (language)
+英语 yīngyǔ English (language)
+都 dōu both;all
+学 xué to study;to learn
+也 yě also;too
+写 xiě to write
+汝字 hànzì Chinese character
+
 Grammar:
-"Expressing plural forms with 们（ nu).Expressing"all"with"都（ dōu)"Subject t 都（ ol ou)t Verb t Object
-both;all
-° Expressing"also"with"也（ yě)Subject t 也（ yě)t Verb t Object
-2150
+- Expressing plural forms with 们（men)
+- Expressing "all" with "都（dōu)
+- Subject + 都（dōu, both;all) + Verb + Object
+- Expressing "also" with "也（yě) Subject + 也（yě, also) + Verb + Object
 
 Pagina 3
 School1
-\men affix个 1-7plural maker
-for people
-、， shuō verb讠 1 无 speak,talk;sayjyj 吾"nyǔ noon
-Chinese(language）
-、 yīngyǔ noun英 1 吾 English(language)
+们 men plural maker for people affix
+说 shuō speak;talk;say verb
+汉语 hànyǔ Chinese(language）noun
+英语 yīngyǔ English(language) noun
 
 Pagina 4
 中国人说汉语。
 我们说英语。我们说汉语。
-我们※是美国人。他们说汉语。他们说英语。
+我们是美国人。我们不是美国人
+他们说汉语。他们说英语。
 他们说汉语吗？他们说汉语。
 你们说汉语吗？我们不说汉语。
 他说汉语吗？
 你们说英语吗？我们说英语。
 
 Pagina 5
-zhōngguórénshuōhinyǒ ①中国人说汉语。Chinese people speak Chinese.
-wǒ men shuōyīngyǔ wǒ men shuōhan yǔ我们说英语。我们说汉语。We speak English.We speak Chinese.
-wǒ men shì Měi guórén
-是美国人。我们 t,are American.
-Tō men shuōh in yǔ Tō men shuōyīngyǒ他们说汉语。他们说英语。They speak Chinese.They speak English.Ti men shuōhzn yǔ ma?Ti men shuō ninyǒ他们说汉语吗？他们说汉语。Do they speak Chinese?"yes"...
-Nǐ men shuō h in yǔ ma?wǒ men bù shuō han y Ǔ你们说汉语吗？我们不说汉语。Do you speak Chinese?"No,we don't"...
-Tōshuōh in yǔ ma
+
+zhōng guó rén shuō hàn yǔ
+中国人说汉语。
+Chinese people speak Chinese.
+
+wǒ men shuō yīng yǔ
+我们说英语。
+We speak English.
+
+wǒ men shuō hàn yǔ
+我们说汉语。
+We speak Chinese.
+
+wǒ men shì Měi guó rén
+我们是美国人。 
+We are American.
+
+Tā men shuō hàn yǔ
+他们说汉语。
+They speak Chinese.
+
+Tā men shuō yīng yǔ
+他们说英语。
+They speak English.
+
+A:
+Tā men shuō hàn yǔ ma?
+他们说汉语吗？
+Do they speak Chinese?
+
+B:
+Tā men shuō hàn yǔ
+他们说汉语。
+They speak Chinese.
+
+A:
+Nǐ men shuō hàn yǔ ma?
+你们说汉语吗？
+Do you (plural) speak Chinese?
+
+B:
+wǒ men bù shuō hàn yǔ
+我们不说汉语。
+We don't speak Chinese.
+
+Tā shuō hàn yǔ ma?
 他说汉语吗？
 Do him speak Chinese?
-Nǐ men shuōyīngyǔ ma?wǒ men shuōyīng yǔ你们说英语吗？我们说英语。Do you speak English?Ye speak English.
+
+A:
+Nǐ men shuō yīng yǔ ma?
+你们说英语吗？
+Do you speak English?
+
+B:
+wǒ men shuō yīng yǔ
+我们说英语。
+We speak English.
 
 Pagina 6
 School1
-者 dōu adverb_乃 an学 né un-_-study i learn
+都 dōu both;all adverb
+学 xué study;learn verb
 
 Pagina 7
 他们不说英语。我们都说英语。
@@ -54,40 +111,48 @@ Pagina 7
 我们都学汉语。
 
 Pagina 8
-Tō men bùshuōyīngyǒ
-②他们不说英语。
+
+Tā men bù shuō yīng yǔ
+他们不说英语。
 Them do not speak English.
-wǒ men dōu shuōyīngyǔ
+
+wǒ men dōu shuō yīng yǔ
 我们都说英语。
 We all speak English.
-TĪ men dōu shi Zhōngguórèn
+
+Tā men dōu shì Zhōng guó rèn
 他们都是中国人。
 They are all Chinese.
-wǒ men dōu shì Meǐguórèn
+
+wǒ men dōu shì Meǐ guó rèn
 我们都是美国人。
 We are all American.
-wǒ men dōutvéhin yǒ
+
+wǒ men dōu xué hàn yǔ
 我们都学汉语。
 We all learn Chinese.
-Ti men dōu xvéyīng yǔ
+
+Tā men dōu xvéyīng yǔ
 他们都学英语。
 They all learn English.
-Nǐ men dōu xuéhin yǔ
+
+Nǐ men dōu xué hàn yǔ
 你们都学汉语。
 You all learn Chinese.
-wǒ men dōuxué h in yǔ
+
+wǒ men dōu xué hàn yǔ
 我们都学汉语。
 We all learn Chinese
 
 Pagina 9
 School1
-yě adverb也 also i too
-xiě verb写 wie
-ˋ hinzì noun个又 1 子 Chinese character
+也 yě also;too adverb
+写 xiě write verb
+汉字 hànzì Chinese character noun
 
 Pagina 10
-Ai 你们都学汉语吗？
-Bi 我们都学汉语。
+A:你们都学汉语吗？
+B:我们都学汉语。
 他们都学英语。
 他们都学汉语。他们不说英语。
 我写汉字。
@@ -95,27 +160,38 @@ Bi 我们都学汉语。
 她也写汉字
 
 Pagina 11
-Nǐ men dōuxvéh in yǔ ma
-Ai 你们都学汉语吗？
-Do you(e l u r l)all learn Chinese?
-wǒ men dōutvé h in yǔ
-Bi 我们都学汉语。
-We all learn Chinese.Tai men dōuxvéyīngyǔ
+
+A:
+Nǐ men dōu xué hàn yǔ ma?
+你们都学汉语吗？
+Do you (plural) all learn Chinese?
+
+B:
+wǒ men dōu xué hàn yǔ
+我们都学汉语。
+We all learn Chinese.
+
+Tā men dōu xué yīng yǔ
 他们都学英语。
 They all learn English.
-Tō men dōu tvéhzn yǔ
+
+Tā men dōu xué hàn yǔ
 他们都学汉语。
 They all learn Chinese.
-To men bù shuōyīngyǔ
+
+Tā men bù shuō yīng yǔ
 他们不说英语。
-they do not speak English.③
-wǒxiěhànzì
+they do not speak English.
+
+wǒ xiě hàn zì
 我写汉字。
 I Write Chinese characters.
-tō men xiěhznzì
+
+tā men xiě hàn zì
 他们写汉字。
 They write Chinese characters.
-Tōyěxiehinzì
+
+Tā yě xiě hàn zì
 她也写汉字。
 She also writes Chinese characters.
 
@@ -127,38 +203,31 @@ Pagina 12
 我也学汉字。
 
 Pagina 13
-wǒ men yěshìzhōngguórén
+
+wǒ men yě shì zhōng guó rén
 我们也是中国人。
 We also are Chinese.
-wǒ men yěxiě hin zi
+
+wǒ men yě xiě hàn zì
 我们也写汉字。
 We also write Chinese characters.
-wǒ men yěshuōh in yǔ
+
+wǒ men yě shuō hàn yǔ
 我们也说汉语。
 We also speak Chinese.
-Tō men yěxiěhznzì
+
+Tā men yě xiě hàn zì
 他们也写汉字。
-They also write Chinese characters.Ti men yěshìzhōngguó rén
+They also write Chinese characters.
+
+Tā men yě shì zhōng guó rén
 他们也是中国人。
 They also are Chinese.
-wǒyě xuěhinzì
-我也学汉字。
-I also learn Chinese characters.讠吾 yǔ the words spoken(i)
-from our mouths （口）language i speech forms speech （讠吾）1 ↘。☁
-至少了
 
-Pagina 14
-it's xvé A child （子） sits in front子 to learn Of a desk(eiltogr.ph:tn)to study studying （学） their books.1 ↘ 1c3
-4 ↓-27E
-※>8
-j ㄡ h in In ancient times,when
-people wrote chinese charactersChinese(language)；（汉） they needed to
-use their right hand （又）
-H an ethnic group to dip the brush1into ihk(i)
-2 ↘
-潞
-i'-1zi In ancient times ，子 only the boys （子） of
-the household(ii)Character were allowed to learn
-1 ↘ Chinese characters （字）,it 了
-五 4
-ft)6
+wǒ yě xuě hàn zì
+我也学汉字。
+I also learn Chinese characters.
+
+pagina 14
+... caratteri ...
+

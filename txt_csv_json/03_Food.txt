@@ -1,18 +1,14 @@
 Pagina 1
 Food
-nmmminmmmmmmmmmnmnrninmwnnnn
 
 Pagina 2
-Food_lesson1
-禾口 hé conjunction
-and
-Chi verb口乞 to eat
-苹果 eíngguǒ noun
-apple
-西 1 〖✗ Tguā noun
-watermelon芒 I) man gguǒ noun
-Mango
-bōluó noun菠萝 eineaeele
+Food_lesson 1
+和 hé and conjunction
+吃 chī to eat verb
+苹果 píngguǒ apple noun
+西瓜 xīguā watermelon noun
+芒果 mángguǒ mango noun
+菠萝 bōluó pineapple noun
 
 Pagina 3
 我吃莱果。

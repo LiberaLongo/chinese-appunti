@@ -1,0 +1,173 @@
+[
+  {
+    "chinese": "和",
+    "numbered_pinyin": "he2",
+    "pinyin": "",
+    "english": "hé",
+    "part_of_speech": "and",
+    "null": [
+      "conjunction"
+    ],
+    "category": "03_food"
+  },
+  {
+    "chinese": "吃",
+    "numbered_pinyin": "chi1",
+    "pinyin": "chī",
+    "english": "to eat",
+    "part_of_speech": "verb",
+    "category": "03_food"
+  },
+  {
+    "chinese": "苹果",
+    "numbered_pinyin": "ping2guo3",
+    "pinyin": "píngguǒ",
+    "english": "apple",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "西瓜",
+    "numbered_pinyin": "xi1gua1",
+    "pinyin": "xīguā",
+    "english": "watermelon",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "芒果",
+    "numbered_pinyin": "mang2guo3",
+    "pinyin": "mángguǒ",
+    "english": "mango",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "菠萝",
+    "numbered_pinyin": "bo1luo2",
+    "pinyin": "bōluó",
+    "english": "pineapple",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "喜欢",
+    "numbered_pinyin": "xi3huan0",
+    "pinyin": "xǐhuan",
+    "english": "to like",
+    "part_of_speech": "verb",
+    "category": "03_food"
+  },
+  {
+    "chinese": "面包",
+    "numbered_pinyin": "mian4bao1",
+    "pinyin": "miànbāo",
+    "english": "bread",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "鸡蛋",
+    "numbered_pinyin": "ji1dan4",
+    "pinyin": "jīdàn",
+    "english": "egg",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "饼干",
+    "numbered_pinyin": "bing3gan1",
+    "pinyin": "bǐnggān",
+    "english": "cookie;bisquit",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "水果",
+    "numbered_pinyin": "shui3guo3",
+    "pinyin": "shuǐguǒ",
+    "english": "fruit",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "喝",
+    "numbered_pinyin": "he1",
+    "pinyin": "hē",
+    "english": "to drink",
+    "part_of_speech": "verb",
+    "category": "03_food"
+  },
+  {
+    "chinese": "茶",
+    "numbered_pinyin": "cha2",
+    "pinyin": "chá",
+    "english": "tea",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "咖啡",
+    "numbered_pinyin": "ka1fei1",
+    "pinyin": "kāfēi",
+    "english": "coffee",
+    "part_of_speech": "adjective",
+    "category": "03_food"
+  },
+  {
+    "chinese": "果汁",
+    "numbered_pinyin": "guo3zhi1",
+    "pinyin": "guǒzhī",
+    "english": "juice",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "水",
+    "numbered_pinyin": "shui3",
+    "pinyin": "shuǐ",
+    "english": "water",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "想",
+    "numbered_pinyin": "xiang3",
+    "pinyin": "xiǎng",
+    "english": "to want",
+    "part_of_speech": "verb",
+    "category": "03_food"
+  },
+  {
+    "chinese": "买",
+    "numbered_pinyin": "mai3",
+    "pinyin": "mǎi",
+    "english": "to buy",
+    "part_of_speech": "verb",
+    "category": "03_food"
+  },
+  {
+    "chinese": "牛奶",
+    "numbered_pinyin": "niu4nai3",
+    "pinyin": "niùnǎi",
+    "english": "milk (cow milk)",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "啤酒",
+    "numbered_pinyin": "pi2jiu3",
+    "pinyin": "píjiǔ",
+    "english": "beer",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  },
+  {
+    "chinese": "可乐",
+    "numbered_pinyin": "ke3le4",
+    "pinyin": "kělè",
+    "english": "cola",
+    "part_of_speech": "noun",
+    "category": "03_food"
+  }
+]

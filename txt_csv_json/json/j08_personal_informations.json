@@ -1,0 +1,138 @@
+[
+  {
+    "chinese": "叫",
+    "numbered_pinyin": "jiao4",
+    "pinyin": "jiào",
+    "english": "to be called;to call",
+    "part_of_speech": "verb",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "什么",
+    "numbered_pinyin": "shen2me0",
+    "pinyin": "shénme",
+    "english": "what",
+    "part_of_speech": "pronoun",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "姓",
+    "numbered_pinyin": "xing4",
+    "pinyin": "xìng",
+    "english": "to be surnamed;surname;last name;family name",
+    "part_of_speech": "verb",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "龙大",
+    "numbered_pinyin": "Long2da4",
+    "pinyin": "Lóngdà",
+    "english": "LongDa (龙 family name)",
+    "part_of_speech": "name",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "谁",
+    "numbered_pinyin": "shei2",
+    "pinyin": "shéi",
+    "english": "who;whom",
+    "part_of_speech": "pronoun",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "哪",
+    "numbered_pinyin": "na3",
+    "pinyin": "nǎ",
+    "english": "which",
+    "part_of_speech": "pronoun",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "国",
+    "numbered_pinyin": "guo2",
+    "pinyin": "guó",
+    "english": "country",
+    "part_of_speech": "noun",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "岁",
+    "numbered_pinyin": "sui4",
+    "pinyin": "suì",
+    "english": "years old",
+    "part_of_speech": "measure word",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "多大",
+    "numbered_pinyin": "duo1da4",
+    "pinyin": "duōdà",
+    "english": "how old",
+    "part_of_speech": "",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "呢",
+    "numbered_pinyin": "ne0",
+    "pinyin": "ne",
+    "english": "what about",
+    "part_of_speech": "auxiliary",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "老师",
+    "numbered_pinyin": "lao3shi1",
+    "pinyin": "lǎoshī",
+    "english": "teacher (old master)",
+    "part_of_speech": "noun",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "医生",
+    "numbered_pinyin": "yi1sheng1",
+    "pinyin": "yīshēng",
+    "english": "doctor",
+    "part_of_speech": "noun",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "学生",
+    "numbered_pinyin": "xue2sheng1",
+    "pinyin": "xuéshēng",
+    "english": "student",
+    "part_of_speech": "noun",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "北京",
+    "numbered_pinyin": "Bei3jing1",
+    "pinyin": "Běijīng",
+    "english": "Beijing (capital of China)",
+    "part_of_speech": "",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "上海",
+    "numbered_pinyin": "Shang4hai3",
+    "pinyin": "Shànghǎi",
+    "english": "Shanghai (upper sea)",
+    "part_of_speech": "noun",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "纽约",
+    "numbered_pinyin": "Niu3yue1",
+    "pinyin": "Niǔyuē",
+    "english": "New York",
+    "part_of_speech": "noun",
+    "category": "08_personal_informations"
+  },
+  {
+    "chinese": "伦敦",
+    "numbered_pinyin": "Lun2dun1",
+    "pinyin": "Lúndūn",
+    "english": "London",
+    "part_of_speech": "",
+    "category": "08_personal_informations"
+  }
+]

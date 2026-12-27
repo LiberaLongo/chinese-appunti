@@ -1,0 +1,146 @@
+[
+  {
+    "chinese": "一",
+    "numbered_pinyin": "yi1",
+    "pinyin": "yī",
+    "english": "one;1",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "二",
+    "numbered_pinyin": "er4",
+    "pinyin": "èr",
+    "english": "two;2",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "三",
+    "numbered_pinyin": "san1",
+    "pinyin": "sān",
+    "english": "three;3",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "四",
+    "numbered_pinyin": "si4",
+    "pinyin": "sì",
+    "english": "four;4",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "五",
+    "numbered_pinyin": "wu3",
+    "pinyin": "wǔ",
+    "english": "five;5",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "六",
+    "numbered_pinyin": "liu4",
+    "pinyin": "liù",
+    "english": "six;6",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "七",
+    "numbered_pinyin": "qi1",
+    "pinyin": "qī",
+    "english": "seven;7",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "八",
+    "numbered_pinyin": "ba1",
+    "pinyin": "bā",
+    "english": "eight;8",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "九",
+    "numbered_pinyin": "jiu3",
+    "pinyin": "jiǔ",
+    "english": "nine;9",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "十",
+    "numbered_pinyin": "shi2",
+    "pinyin": "shí",
+    "english": "ten;10",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "百",
+    "numbered_pinyin": "bai3",
+    "pinyin": "bǎi",
+    "english": "hundred;100",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "两",
+    "numbered_pinyin": "liang3",
+    "pinyin": "liǎng",
+    "english": "(before measure words) two;2",
+    "part_of_speech": "number",
+    "category": "04_money"
+  },
+  {
+    "chinese": "块",
+    "numbered_pinyin": "kuai4",
+    "pinyin": "kuài",
+    "english": "chinese currency (yuan)",
+    "part_of_speech": "measure word",
+    "category": "04_money"
+  },
+  {
+    "chinese": "多少",
+    "numbered_pinyin": "duo1shao0",
+    "pinyin": "duōshao",
+    "english": "how much;how many",
+    "part_of_speech": "pronoun",
+    "category": "04_money"
+  },
+  {
+    "chinese": "钱",
+    "numbered_pinyin": "qian2",
+    "pinyin": "qián",
+    "english": "money",
+    "part_of_speech": "noun",
+    "category": "04_money"
+  },
+  {
+    "chinese": "个",
+    "numbered_pinyin": "ge4",
+    "pinyin": "gè",
+    "english": "[general measure word]",
+    "part_of_speech": "measure word",
+    "category": "04_money"
+  },
+  {
+    "chinese": "杯",
+    "numbered_pinyin": "bei1",
+    "pinyin": "bēi",
+    "english": "(measure word) cup",
+    "part_of_speech": "measure word",
+    "category": "04_money"
+  },
+  {
+    "chinese": "瓶",
+    "numbered_pinyin": "ping2",
+    "pinyin": "píng",
+    "english": "(measure word) bottle",
+    "part_of_speech": "measure word",
+    "category": "04_money"
+  }
+]

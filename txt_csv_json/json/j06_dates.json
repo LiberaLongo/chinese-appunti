@@ -1,0 +1,234 @@
+[
+  {
+    "chinese": "昨天",
+    "numbered_pinyin": "zuo2tian1",
+    "pinyin": "zuótiān",
+    "english": "yesterday",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "今天",
+    "numbered_pinyin": "jin1tian1",
+    "pinyin": "jīntiān",
+    "english": "today",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "明天",
+    "numbered_pinyin": "ming2tian1",
+    "pinyin": "míngtiān",
+    "english": "tomorrow",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "生日",
+    "numbered_pinyin": "sheng1ri4",
+    "pinyin": "shēngrì",
+    "english": "birthday",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "零",
+    "numbered_pinyin": "ling2",
+    "pinyin": "líng",
+    "english": "zero;0",
+    "part_of_speech": "number",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "星期一",
+    "numbered_pinyin": "xing1qi1yi1",
+    "pinyin": "xīngqīyī",
+    "english": "Monday",
+    "part_of_speech": "",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "星期二",
+    "numbered_pinyin": "xing1qi1er4",
+    "pinyin": "xīngqīèr",
+    "english": "Tuesday",
+    "part_of_speech": "",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "星期三",
+    "numbered_pinyin": "xing1qi1san1",
+    "pinyin": "xīngqīsān",
+    "english": "Wednesday",
+    "part_of_speech": "",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "星期四",
+    "numbered_pinyin": "xing1qi1si4",
+    "pinyin": "xīngqīsì",
+    "english": "Thursday",
+    "part_of_speech": "",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "星期五",
+    "numbered_pinyin": "xing1qi1wu3",
+    "pinyin": "xīngqīwǔ",
+    "english": "Friday",
+    "part_of_speech": "",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "星期六",
+    "numbered_pinyin": "xing1qi1liu4",
+    "pinyin": "xīngqīliù",
+    "english": "Saturday",
+    "part_of_speech": "",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "星期天",
+    "numbered_pinyin": "xing1qi1tian1",
+    "pinyin": "xīngqītiān",
+    "english": "Sunday",
+    "part_of_speech": "",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "一月",
+    "numbered_pinyin": "yi1yue4",
+    "pinyin": "yīyuè",
+    "english": "January",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "二月",
+    "numbered_pinyin": "er4yue4",
+    "pinyin": "èryuè",
+    "english": "February",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "三月",
+    "numbered_pinyin": "san1yue4",
+    "pinyin": "sānyuè",
+    "english": "March",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "四月",
+    "numbered_pinyin": "si4yue4",
+    "pinyin": "sìyuè",
+    "english": "April",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "五月",
+    "numbered_pinyin": "wu3yue4",
+    "pinyin": "wǔyuè",
+    "english": "May",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "六月",
+    "numbered_pinyin": "liu4yue4",
+    "pinyin": "liùyuè",
+    "english": "June",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "七月",
+    "numbered_pinyin": "qi1yue4",
+    "pinyin": "qīyuè",
+    "english": "July",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "八月",
+    "numbered_pinyin": "ba1yue4",
+    "pinyin": "bāyuè",
+    "english": "August",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "九月",
+    "numbered_pinyin": "jiu3yue4",
+    "pinyin": "jiǔyuè",
+    "english": "September",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "十月",
+    "numbered_pinyin": "shi2yue4",
+    "pinyin": "shíyuè",
+    "english": "October",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "十一月",
+    "numbered_pinyin": "shi2yi1yue4",
+    "pinyin": "shíyīyuè",
+    "english": "November",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "十二月",
+    "numbered_pinyin": "shi2er4yue4",
+    "pinyin": "shíèryuè",
+    "english": "December",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "星期",
+    "numbered_pinyin": "xing1qi1",
+    "pinyin": "xīngqī",
+    "english": "week",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "星期几",
+    "numbered_pinyin": "xing1qi1ji3",
+    "pinyin": "xīngqījǐ",
+    "english": "wich day of the week",
+    "part_of_speech": "",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "年",
+    "numbered_pinyin": "nian2",
+    "pinyin": "nián",
+    "english": "year",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "月",
+    "numbered_pinyin": "yue4",
+    "pinyin": "yuè",
+    "english": "month (moon)",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  },
+  {
+    "chinese": "号",
+    "numbered_pinyin": "hao4",
+    "pinyin": "hào",
+    "english": "day (of the month)",
+    "part_of_speech": "noun",
+    "category": "06_dates"
+  }
+]

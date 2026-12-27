@@ -1,0 +1,122 @@
+[
+  {
+    "chinese": "很",
+    "numbered_pinyin": "hen3",
+    "pinyin": "hěn",
+    "english": "(adverb of degree) very",
+    "part_of_speech": "adverb",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "大",
+    "numbered_pinyin": "da4",
+    "pinyin": "dà",
+    "english": "big",
+    "part_of_speech": "adjective",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "小",
+    "numbered_pinyin": "xiao3",
+    "pinyin": "xiǎo",
+    "english": "small",
+    "part_of_speech": "adjective",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "冷",
+    "numbered_pinyin": "leng3",
+    "pinyin": "lěng",
+    "english": "cold",
+    "part_of_speech": "adjective",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "热",
+    "numbered_pinyin": "re4",
+    "pinyin": "rè",
+    "english": "hot",
+    "part_of_speech": "adjective",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "非常",
+    "numbered_pinyin": "fei1chang2",
+    "pinyin": "fēicháng",
+    "english": "very;extremely",
+    "part_of_speech": "adverb",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "干净",
+    "numbered_pinyin": "gan1jing4",
+    "pinyin": "gānjìng",
+    "english": "clean",
+    "part_of_speech": "adjective",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "漂亮",
+    "numbered_pinyin": "piao4liang0",
+    "pinyin": "piàoliang",
+    "english": "beautiful",
+    "part_of_speech": "adjective",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "汉堡",
+    "numbered_pinyin": "han4bao3",
+    "pinyin": "hànbǎo",
+    "english": "hambrger",
+    "part_of_speech": "noun",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "薯条",
+    "numbered_pinyin": "shu3tiao2",
+    "pinyin": "shǔtiáo",
+    "english": "french fries (potato strip)",
+    "part_of_speech": "",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "好吃",
+    "numbered_pinyin": "hao3chi1",
+    "pinyin": "hǎochī",
+    "english": "tasty;delicious (for food)",
+    "part_of_speech": "adjective",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "好喝",
+    "numbered_pinyin": "hao3he1",
+    "pinyin": "hǎohē",
+    "english": "tasty (for drinks)",
+    "part_of_speech": "",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "真",
+    "numbered_pinyin": "zhen1",
+    "pinyin": "zhēn",
+    "english": "really;truly",
+    "part_of_speech": "adverb",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "便宜",
+    "numbered_pinyin": "pian2yi0",
+    "pinyin": "piányi",
+    "english": "cheap;unexpensive",
+    "part_of_speech": "adjective",
+    "category": "10_hometown"
+  },
+  {
+    "chinese": "贵",
+    "numbered_pinyin": "gui4",
+    "pinyin": "guì",
+    "english": "expensive",
+    "part_of_speech": "adjective",
+    "category": "10_hometown"
+  }
+]

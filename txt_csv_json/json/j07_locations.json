@@ -1,0 +1,138 @@
+[
+  {
+    "chinese": "饭馆",
+    "numbered_pinyin": "fan4guan3",
+    "pinyin": "fànguǎn",
+    "english": "restaurant",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "超市",
+    "numbered_pinyin": "chao2shi1",
+    "pinyin": "cháoshī",
+    "english": "supermarket",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "学校",
+    "numbered_pinyin": "xue2xiao4",
+    "pinyin": "xuéxiào",
+    "english": "school",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "公司",
+    "numbered_pinyin": "gong1si1",
+    "pinyin": "gōngsī",
+    "english": "company",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "去",
+    "numbered_pinyin": "qu4",
+    "pinyin": "qù",
+    "english": "to go",
+    "part_of_speech": "verb",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "商店",
+    "numbered_pinyin": "shang1dian4",
+    "pinyin": "shāngdiàn",
+    "english": "shop;store",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "机场",
+    "numbered_pinyin": "ji1chang3",
+    "pinyin": "jīchǎng",
+    "english": "airport",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "医院",
+    "numbered_pinyin": "yi1yuan4",
+    "pinyin": "yīyuàn",
+    "english": "hospital",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "哪里",
+    "numbered_pinyin": "na3li0",
+    "pinyin": "nǎli",
+    "english": "where",
+    "part_of_speech": "pronoun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "在",
+    "numbered_pinyin": "zai4",
+    "pinyin": "zài",
+    "english": "(located) at;(to be) in; on",
+    "part_of_speech": "verb",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "前边",
+    "numbered_pinyin": "qian2bian0",
+    "pinyin": "qiánbian",
+    "english": "front;front side",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "后边",
+    "numbered_pinyin": "hou4bian0",
+    "pinyin": "hòubian",
+    "english": "behind;back side",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "公园",
+    "numbered_pinyin": "gong1yuan2",
+    "pinyin": "gōngyuán",
+    "english": "park",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "酒店",
+    "numbered_pinyin": "jiu3dian4",
+    "pinyin": "jiǔdiàn",
+    "english": "hotel",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "银行",
+    "numbered_pinyin": "yin2hang2",
+    "pinyin": "yínháng",
+    "english": "bank",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "厕所",
+    "numbered_pinyin": "ce4suo3",
+    "pinyin": "cèsuǒ",
+    "english": "restroom;toilet;bathroom",
+    "part_of_speech": "noun",
+    "category": "07_locations"
+  },
+  {
+    "chinese": "附近",
+    "numbered_pinyin": "fu4jin4",
+    "pinyin": "fùjìn",
+    "english": "nearby;near;close to",
+    "part_of_speech": "adjective",
+    "category": "07_locations"
+  }
+]

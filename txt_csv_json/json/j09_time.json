@@ -1,0 +1,98 @@
+[
+  {
+    "chinese": "点",
+    "numbered_pinyin": "dian3",
+    "pinyin": "diǎn",
+    "english": "o'clock",
+    "part_of_speech": "noun",
+    "category": "09_time"
+  },
+  {
+    "chinese": "分",
+    "numbered_pinyin": "fen1",
+    "pinyin": "fēn",
+    "english": "minute;min",
+    "part_of_speech": "measure word",
+    "category": "09_time"
+  },
+  {
+    "chinese": "现在",
+    "numbered_pinyin": "xian4zai4",
+    "pinyin": "xiànzài",
+    "english": "now",
+    "part_of_speech": "noun",
+    "category": "09_time"
+  },
+  {
+    "chinese": "起床",
+    "numbered_pinyin": "qi3chuang2",
+    "pinyin": "qǐchuáng",
+    "english": "to get up;to get out bed",
+    "part_of_speech": "verb",
+    "category": "09_time"
+  },
+  {
+    "chinese": "睡觉",
+    "numbered_pinyin": "shui4jiao4",
+    "pinyin": "shuìjiào",
+    "english": "to sleep;to go to sleep;to go to bed",
+    "part_of_speech": "verb",
+    "category": "09_time"
+  },
+  {
+    "chinese": "吃饭",
+    "numbered_pinyin": "chi1fan4",
+    "pinyin": "chīfàn",
+    "english": "to have a meal;to eat (a meal)",
+    "part_of_speech": "verb",
+    "category": "09_time"
+  },
+  {
+    "chinese": "洗澡",
+    "numbered_pinyin": "xi3zao3",
+    "pinyin": "xǐzǎo",
+    "english": "to shower;to take a shower;to bath;to take a bath",
+    "part_of_speech": "verb",
+    "category": "09_time"
+  },
+  {
+    "chinese": "早上",
+    "numbered_pinyin": "zao3shang0",
+    "pinyin": "zǎoshang",
+    "english": "early morning",
+    "part_of_speech": "noun",
+    "category": "09_time"
+  },
+  {
+    "chinese": "上午",
+    "numbered_pinyin": "shang4wu3",
+    "pinyin": "shàngwǔ",
+    "english": "late morning",
+    "part_of_speech": "noun",
+    "category": "09_time"
+  },
+  {
+    "chinese": "中午",
+    "numbered_pinyin": "zhong1wu3",
+    "pinyin": "zhōngwǔ",
+    "english": "noon;midday",
+    "part_of_speech": "noun",
+    "category": "09_time"
+  },
+  {
+    "chinese": "下午",
+    "numbered_pinyin": "xia4wu3",
+    "pinyin": "xiàwǔ",
+    "english": "afternoon",
+    "part_of_speech": "noun",
+    "category": "09_time"
+  },
+  {
+    "chinese": "晚上",
+    "numbered_pinyin": "wan3shang0",
+    "pinyin": "wǎnshang",
+    "english": "evening;night",
+    "part_of_speech": "noun",
+    "category": "09_time"
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "chinese": "爸爸",
+    "numbered_pinyin": "ba4ba0",
+    "pinyin": "bàba",
+    "english": "father;dad",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "妈妈",
+    "numbered_pinyin": "ma1ma0",
+    "pinyin": "māma",
+    "english": "mother;mom",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "爷爷",
+    "numbered_pinyin": "ye2ye0",
+    "pinyin": "yéye",
+    "english": "(paternal) grandfather",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "奶奶",
+    "numbered_pinyin": "nai3nai0",
+    "pinyin": "nǎinai",
+    "english": "(paternal) grandmother",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "哥哥",
+    "numbered_pinyin": "ge1ge0",
+    "pinyin": "gēge",
+    "english": "older brother",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "姐姐",
+    "numbered_pinyin": "jie3jie0",
+    "pinyin": "jiějie",
+    "english": "older sister",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "弟弟",
+    "numbered_pinyin": "di4di0",
+    "pinyin": "dìdi",
+    "english": "younger brother",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "妹妹",
+    "numbered_pinyin": "mei4mei0",
+    "pinyin": "mèimei",
+    "english": "yougner sister",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "的",
+    "numbered_pinyin": "de0",
+    "pinyin": "de",
+    "english": "~'s (possessive particle)",
+    "part_of_speech": "auxiliary",
+    "category": "05_family"
+  },
+  {
+    "chinese": "爱",
+    "numbered_pinyin": "ai4",
+    "pinyin": "ài",
+    "english": "to love",
+    "part_of_speech": "verb",
+    "category": "05_family"
+  },
+  {
+    "chinese": "有",
+    "numbered_pinyin": "you3",
+    "pinyin": "yǒu",
+    "english": "to have;there is;there are",
+    "part_of_speech": "verb",
+    "category": "05_family"
+  },
+  {
+    "chinese": "没有",
+    "numbered_pinyin": "mei2you3",
+    "pinyin": "méiyǒu",
+    "english": "to not have",
+    "part_of_speech": "verb",
+    "category": "05_family"
+  },
+  {
+    "chinese": "口",
+    "numbered_pinyin": "kou3",
+    "pinyin": "kǒu",
+    "english": "mouth;measure word for family members",
+    "part_of_speech": "measure word",
+    "category": "05_family"
+  },
+  {
+    "chinese": "家",
+    "numbered_pinyin": "jia1",
+    "pinyin": "jiā",
+    "english": "family",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "几",
+    "numbered_pinyin": "ji3",
+    "pinyin": "jǐ",
+    "english": "how much;how many",
+    "part_of_speech": "number",
+    "category": "05_family"
+  },
+  {
+    "chinese": "猫",
+    "numbered_pinyin": "mao1",
+    "pinyin": "māo",
+    "english": "cat",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "狗",
+    "numbered_pinyin": "gou3",
+    "pinyin": "gǒu",
+    "english": "dog",
+    "part_of_speech": "noun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "这",
+    "numbered_pinyin": "zhe4",
+    "pinyin": "zhè",
+    "english": "this",
+    "part_of_speech": "pronoun",
+    "category": "05_family"
+  },
+  {
+    "chinese": "那",
+    "numbered_pinyin": "na4",
+    "pinyin": "nà",
+    "english": "that",
+    "part_of_speech": "pronoun",
+    "category": "05_family"
+  }
+]

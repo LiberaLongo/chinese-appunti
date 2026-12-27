@@ -2,12 +2,9 @@
   {
     "chinese": "和",
     "numbered_pinyin": "he2",
-    "pinyin": "",
-    "english": "hé",
-    "part_of_speech": "and",
-    "null": [
-      "conjunction"
-    ],
+    "pinyin": "hé",
+    "english": "and",
+    "part_of_speech": "conjunction",
     "category": "03_food"
   },
   {

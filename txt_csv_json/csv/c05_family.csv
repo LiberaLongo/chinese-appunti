@@ -1,20 +1,20 @@
 chinese,numbered_pinyin,pinyin,english,part_of_speech
-爸爸,ba4ba0,bàba,father;dad,
-妈妈,ma1ma0,māma,mother;mom,
-爷爷,ye2ye0,yéye,(paternal) grandfather,
-奶奶,nai3nai0,nǎinai,(paternal) grandmother,
-哥哥,ge1ge0,gēge,older brother,
-姐姐,jie3jie0,jiějie,older sister,
-弟弟,di4di0,dìdi,younger brother,
-妹妹,mei4mei0,mèimei,yougner sister,
-的,de0,de,~'s (possessive particle),
-爱,ai4,ài,to love,
-有,you3,yǒu,to have;there is;there are,
-没有,mei2you3,méiyǒu,to not have,
-口,kou3,kǒu,mouth;measure word for family members,
-家,jia1,jiā,family,
-几,ji3,jǐ,how much;how many (al posto del numero per formare una domanda),
-猫,mao1,māo,cat,
-狗,gou3,gǒu,dog,
-这,zhe4,zhè,this,
-那,na4,nà,that,
+爸爸,ba4ba0,bàba,father;dad,noun
+妈妈,ma1ma0,māma,mother;mom,noun
+爷爷,ye2ye0,yéye,(paternal) grandfather,noun
+奶奶,nai3nai0,nǎinai,(paternal) grandmother,noun
+哥哥,ge1ge0,gēge,older brother,noun
+姐姐,jie3jie0,jiějie,older sister,noun
+弟弟,di4di0,dìdi,younger brother,noun
+妹妹,mei4mei0,mèimei,yougner sister,noun
+的,de0,de,~'s (possessive particle),auxiliary
+爱,ai4,ài,to love,verb
+有,you3,yǒu,to have;there is;there are,verb
+没有,mei2you3,méiyǒu,to not have,verb
+口,kou3,kǒu,mouth;measure word for family members,measure word
+家,jia1,jiā,family,noun
+几,ji3,jǐ,how much;how many,number
+猫,mao1,māo,cat,noun
+狗,gou3,gǒu,dog,noun
+这,zhe4,zhè,this,pronoun
+那,na4,nà,that,pronoun

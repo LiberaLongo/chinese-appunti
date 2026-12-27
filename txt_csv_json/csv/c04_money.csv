@@ -1,19 +1,19 @@
 chinese,numbered_pinyin,pinyin,english,part_of_speech
-一,yi1,yī,one;1
-二,er4,èr,two;2
-三,san1,sān,three;3
-四,si4,sì,four;4
-五,wu3,wǔ,five;5
-六,liu4,liù,six;6
-七,qi1,qī,seven;7
-八,ba1,bā,eight;8
-九,jiu3,jiǔ,nine;9
-十,shi2,shí,ten;10
-百,bai3,bǎi,hundred;100
-两,liang3,liǎng,(before measure words) two;2
-块,kuai4,kuài,chinese currency (yuan)
-多少,duo1shao0,duōshao,how much;how many
-钱,qian2,qián,money
-个,ge4,gè,general measure word
-杯,bei1,bēi,(measure word) cup
-瓶,ping2,píng,(measure word) bottle
+一,yi1,yī,one;1,number
+二,er4,èr,two;2,number
+三,san1,sān,three;3,number
+四,si4,sì,four;4,number
+五,wu3,wǔ,five;5,number
+六,liu4,liù,six;6,number
+七,qi1,qī,seven;7,number
+八,ba1,bā,eight;8,number
+九,jiu3,jiǔ,nine;9,number
+十,shi2,shí,ten;10,number
+百,bai3,bǎi,hundred;100,number
+两,liang3,liǎng,(before measure words) two;2,number
+块,kuai4,kuài,chinese currency (yuan),measure word
+多少,duo1shao0,duōshao,how much;how many,pronoun
+钱,qian2,qián,money,noun
+个,ge4,gè,[general measure word],measure word
+杯,bei1,bēi,(measure word) cup,measure word
+瓶,ping2,píng,(measure word) bottle,measure word

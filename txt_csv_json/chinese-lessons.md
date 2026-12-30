@@ -1,7 +1,7 @@
 # Lesson 1 — Hello
 
 | Chinese | Pinyin | English |
-|:---:|:---:|:---:|
+|:---:|:---:|---|
 | 你 | nǐ | you |
 | 好 | hǎo | good |
 | 我 | wǒ | I;me |
@@ -16,12 +16,10 @@
 | 吗 | ma | yes-no questions |
 | 她 | tā | she;her |
 
----
-
 # Lesson 2 — School
 
 | Chinese | Pinyin | English |
-|:---:|:---:|:---:|
+|:---:|:---:|---|
 | 们 | men | plural maker for people |
 | 说 | shuō | speak;talk;say |
 | 汉语 | hànyǔ | Chinese (language) |
@@ -32,12 +30,10 @@
 | 写 | xiě | write |
 | 汉字 | hànzì | Chinese character |
 
----
-
 # Lesson 3 — Food
 
 | Chinese | Pinyin | English |
-|:---:|:---:|:---:|
+|:---:|:---:|---|
 | 和 | hé | and |
 | 吃 | chī | to eat |
 | 苹果 | píngguǒ | apple |
@@ -62,10 +58,44 @@
 
 ---
 
-# Lesson 4 — Money
+# Long Da and I
 
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+---
+
+# I want to practice my chinese
+
+| Chinese | Pinyin | English |
+|:---:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+---
+
+# I'm Lili
+
+| Chinese | Pinyin | English |
+|:---:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+# Lesson 4 — Money
+
+| Chinese | Pinyin | English |
+|:---:|:---:|---|
 | 一 | yī | one;1 |
 | 二 | èr | two;2 |
 | 三 | sān | three;3 |
@@ -85,12 +115,10 @@
 | 杯 | bēi | (measure word) cup |
 | 瓶 | píng | (measure word) bottle |
 
----
-
 # Lesson 5 — Family
 
 | Chinese | Pinyin | English |
-|:---:|:---:|:---:|
+|:---:|:---:|---|
 | 爸爸 | bàba | father;dad |
 | 妈妈 | māma | mother;mom |
 | 爷爷 | yéye | (paternal) grandfather |
@@ -111,12 +139,10 @@
 | 这 | zhè | this |
 | 那 | nà | that |
 
----
-
 # Lesson 6 — Dates
 
 | Chinese | Pinyin | English |
-|:---:|:---:|:---:|
+|:---:|:---:|---|
 | 昨天 | zuótiān | yesterday |
 | 今天 | jīntiān | today |
 | 明天 | míngtiān | tomorrow |
@@ -147,12 +173,10 @@
 | 月 | yuè | month (moon) |
 | 号 | hào | day (of the month) |
 
----
-
 # Lesson 7 — Locations
 
 | Chinese | Pinyin | English |
-|:---:|:---:|:---:|
+|:---:|:---:|---|
 | 饭馆 | fànguǎn | restaurant |
 | 超市 | cháoshī | supermarket |
 | 学校 | xuéxiào | school |
@@ -173,10 +197,56 @@
 
 ---
 
-# Lesson 8 — Personal Informations
+# I love my Family
 
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+---
+
+# a 10 yuan tip
+
+| Chinese | Pinyin | English |
+|:---:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+---
+
+# Duoduo's birthday
+
+| Chinese | Pinyin | English |
+|:---:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+---
+
+# You're in My Hearth
+
+| Chinese | Pinyin | English |
+|:---:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+# Lesson 8 — Personal Informations
+
+| Chinese | Pinyin | English |
+|:---:|:---:|---|
 | 叫 | jiào | to be called;to call |
 | 什么 | shénme | what |
 | 姓 | xìng | to be surnamed;surname;last name;family name |
@@ -195,12 +265,10 @@
 | 纽约 | Niǔyuē | New York |
 | 伦敦 | Lúndūn | London |
 
----
-
 # Lesson 9 — Time
 
 | Chinese | Pinyin | English |
-|:---:|:---:|:---:|
+|:---:|:---:|---|
 | 点 | diǎn | o'clock |
 | 分 | fēn | minute;min |
 | 现在 | xiànzài | now |
@@ -214,12 +282,10 @@
 | 下午 | xiàwǔ | afternoon |
 | 晚上 | wǎnshang | evening;night |
 
----
-
 # Lesson 10 — Hometown
 
 | Chinese | Pinyin | English |
-|:---:|:---:|:---:|
+|:---:|:---:|---|
 | 很 | hěn | (adverb of degree) very |
 | 大 | dà | big |
 | 小 | xiǎo | small |
@@ -237,3 +303,37 @@
 | 贵 | guì | expensive |
 
 ---
+
+# Making Friends on the Internet
+
+| Chinese | Pinyin | English |
+|:---:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+---
+
+# Both Roommates and Strangers
+
+| Chinese | Pinyin | English |
+|:---:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+---
+
+# What Fruit is a "Lili"?
+
+| Chinese | Pinyin | English |
+|:---:|:---:|:---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |

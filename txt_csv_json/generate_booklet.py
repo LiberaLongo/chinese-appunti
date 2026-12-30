@@ -55,7 +55,7 @@ for category in sorted(lessons):
     markdown.append(f"# {heading}\n")
 
     markdown.append("| Chinese | Pinyin | English |")
-    markdown.append("|:---:|:---:|---|")
+    markdown.append("|:---:|:---:|:---:|")
 
     for word in lessons[category]:
         chinese = word["chinese"]

@@ -1,7 +1,7 @@
 # Lesson 1 — Hello
 
 | Chinese | Pinyin | English |
-|:---:|:---:|---|
+|:---:|:---:|:---:|
 | 你 | nǐ | you |
 | 好 | hǎo | good |
 | 我 | wǒ | I;me |
@@ -19,7 +19,7 @@
 # Lesson 2 — School
 
 | Chinese | Pinyin | English |
-|:---:|:---:|---|
+|:---:|:---:|:---:|
 | 们 | men | plural maker for people |
 | 说 | shuō | speak;talk;say |
 | 汉语 | hànyǔ | Chinese (language) |
@@ -33,7 +33,7 @@
 # Lesson 3 — Food
 
 | Chinese | Pinyin | English |
-|:---:|:---:|---|
+|:---:|:---:|:---:|
 | 和 | hé | and |
 | 吃 | chī | to eat |
 | 苹果 | píngguǒ | apple |
@@ -58,44 +58,134 @@
 
 ---
 
-# Long Da and I
+# Long Da and I 
+
+**new words**:
 
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 龙大 | LóngDà | Long Da (a chinese name) |
+| 朋友 | péngyou | friend |
+| 米饭 | mǐfàn | (cooked) rice |
+| 丽丽 | Lìli | Lili (a chinese name) |
+| 情敌 | qíngdí | rival in love |
+
+**story**:
+
+## 我和龙大
+
+我和龙大是朋友。
+
+我是中国人。龙大是美国人。
+
+我学英语，他学汉语。
+
+我喜欢喝茶，他喜欢喝咖啡和可乐。
+
+我不喜欢吃面包，他不喜欢吃米饭。
+
+我喜欢吃苹果，他喜欢吃西瓜。
+
+。。。
+
+我喜欢丽丽，龙大也喜欢她。
+
+我和龙大都喜欢丽丽，我们是“情敌“！
+
+**quiz**:
+
+龙大不喜欢丽丽。
+[True] [False]
+
+我和龙大是朋友，不是情敌。
+[True] [False]
 
 ---
 
 # I want to practice my chinese
 
+**new words**:
+
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 这 | zhè | this |
+| 售货员 | shòuhuòyuán | salesperson; shop assistant |
+| 认识 | rènshi | to recognize; to know |
+| 练 | liàn | to practice |
+
+**story**:
+
+## 我想练汉语
+
+龙大：你好，这是可乐吗？
+
+售货员：这是可乐。
+
+龙大：这是牛奶吗？
+
+售货员：这不是牛奶，这是果汁。
+
+龙大：这是饼干吗？
+
+售货员：这不是饼干，这是面包。你认识汉字吗？
+
+龙大：我是美国人，我不认识汉字。这是啤酒吗？
+
+售货员：这是啤酒。你想买吗？
+
+龙大：我不想买，我想练汉语。
+
+**quiz**:
+
+龙大是中国人。
+[True] [False]
+
+Why has Long Da gone shopping?
+- [A] He wants to buy bread
+- [B] He wants to practice his chinese
+- [C] He wants to buy beer
 
 ---
 
 # I'm Lili
 
+**new words**:
+
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 大学生 | dàxuéshēng | college student; university student |
+| 同学 | tóngxué | classmate; schoolmate |
+| 可以 | kěyǐ | be allowed to; may (used for permission or request); can (possibility of something happening) |
+| 教 | jiāo | to teach |
+
+**story**:
+
+## 我是丽丽
+
+我是丽丽，我是中国人。\
+我喜欢吃水果，芒果，菠萝，西瓜我都喜欢吃。\
+我也喜欢喝果汁。我不喜欢吃鸡蛋，也不喜欢啤酒。
+
+我是大学生，我和龙大是同学。我想学英语。\
+龙大是美国人，他说英语，他可以教我。
+
+**quiz**:
+
+丽丽不喜欢吃__.
+- [A] 西瓜
+- [B] 芒果
+- [C] 菠萝
+- [D] 鸡蛋
+
+What is Long Da occupation?
+- [A] Doctor
+- [B] Teacher
+- [C] College student
 
 # Lesson 4 — Money
 
 | Chinese | Pinyin | English |
-|:---:|:---:|---|
+|:---:|:---:|:---:|
 | 一 | yī | one;1 |
 | 二 | èr | two;2 |
 | 三 | sān | three;3 |
@@ -118,7 +208,7 @@
 # Lesson 5 — Family
 
 | Chinese | Pinyin | English |
-|:---:|:---:|---|
+|:---:|:---:|:---:|
 | 爸爸 | bàba | father;dad |
 | 妈妈 | māma | mother;mom |
 | 爷爷 | yéye | (paternal) grandfather |
@@ -142,7 +232,7 @@
 # Lesson 6 — Dates
 
 | Chinese | Pinyin | English |
-|:---:|:---:|---|
+|:---:|:---:|:---:|
 | 昨天 | zuótiān | yesterday |
 | 今天 | jīntiān | today |
 | 明天 | míngtiān | tomorrow |
@@ -176,7 +266,7 @@
 # Lesson 7 — Locations
 
 | Chinese | Pinyin | English |
-|:---:|:---:|---|
+|:---:|:---:|:---:|
 | 饭馆 | fànguǎn | restaurant |
 | 超市 | cháoshī | supermarket |
 | 学校 | xuéxiào | school |
@@ -199,30 +289,84 @@
 
 # I love my Family
 
+**new words**:
+
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 现在 | xiànzài | now |
+| 家人 | jiārén | family; family members |
+
+**story**:
+
+## 我爱我家 (*)
+
+我家有六口人，爷爷，奶奶，爸爸，妈妈，哥哥和倭。
+我没有姐姐，也没有弟弟和妹妹。
+我妈妈和我是美国人。
+我的爷爷，奶奶，爸爸和哥哥是中国人。
+我们现在在中国。
+我家在医生后边，我的学校在医院附近。
+
+我们说英语，也说英语。
+我们一家人都喜欢写汉字，
+我喜欢写“我爱我家”。
+
+(*) 我家,我妈妈 the 的 (de) is omitted!
+
+**quiz**:
+
+我家在医院前边。
+[True] [False]
+
+我的妈妈是__。
+- [A] 中国人
+- [B] 美国人
 
 ---
 
 # a 10 yuan tip
 
+**new words**:
+
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
+| 小费 |  |  |
+| 大卫 |  |  |
 |  |  |  |
 |  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+
+**story**:
+
+## 十块小费
+
+大卫：一瓶可乐多少钱？
+售货员：一瓶可乐三块。
+大卫：一杯果汁多少钱？
+售货员：一杯果汁六块。
+大卫：一瓶啤酒多少钱？
+售货员：八块。
+大卫：我想买三瓶可乐，两杯果汁，六瓶啤酒，七十九块？
+售货员：六十九块。十块是小费？
+大卫：什么？
+
+**quiz**:
+
+How much money is David going to spend?
+- [A] 79 yuan
+- [B] 69 yuan
+
+大卫不买__。
+- [A] 可乐
+- [B] 果汁
+- [C] 啤酒
+- [D] 牛奶
 
 ---
 
 # Duoduo's birthday
 
+**new words**:
+
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
 |  |  |  |
@@ -230,11 +374,21 @@
 |  |  |  |
 |  |  |  |
 |  |  |  |
+
+**story**:
+
+## 
+
+
+
+**quiz**:
 
 ---
 
 # You're in My Hearth
 
+**new words**:
+
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
 |  |  |  |
@@ -243,10 +397,18 @@
 |  |  |  |
 |  |  |  |
 
+**story**:
+
+## 
+
+
+
+**quiz**:
+
 # Lesson 8 — Personal Informations
 
 | Chinese | Pinyin | English |
-|:---:|:---:|---|
+|:---:|:---:|:---:|
 | 叫 | jiào | to be called;to call |
 | 什么 | shénme | what |
 | 姓 | xìng | to be surnamed;surname;last name;family name |
@@ -268,7 +430,7 @@
 # Lesson 9 — Time
 
 | Chinese | Pinyin | English |
-|:---:|:---:|---|
+|:---:|:---:|:---:|
 | 点 | diǎn | o'clock |
 | 分 | fēn | minute;min |
 | 现在 | xiànzài | now |
@@ -285,7 +447,7 @@
 # Lesson 10 — Hometown
 
 | Chinese | Pinyin | English |
-|:---:|:---:|---|
+|:---:|:---:|:---:|
 | 很 | hěn | (adverb of degree) very |
 | 大 | dà | big |
 | 小 | xiǎo | small |
@@ -306,6 +468,8 @@
 
 # Making Friends on the Internet
 
+**new words**:
+
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
 |  |  |  |
@@ -313,11 +477,21 @@
 |  |  |  |
 |  |  |  |
 |  |  |  |
+
+**story**:
+
+## 
+
+
+
+**quiz**:
 
 ---
 
 # Both Roommates and Strangers
 
+**new words**:
+
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
 |  |  |  |
@@ -325,11 +499,21 @@
 |  |  |  |
 |  |  |  |
 |  |  |  |
+
+**story**:
+
+## 
+
+
+
+**quiz**:
 
 ---
 
 # What Fruit is a "Lili"?
 
+**new words**:
+
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
 |  |  |  |
@@ -337,3 +521,11 @@
 |  |  |  |
 |  |  |  |
 |  |  |  |
+
+**story**:
+
+## 
+
+
+
+**quiz**:

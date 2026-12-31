@@ -6,10 +6,9 @@
 
 | Chinese | Pinyin | English |
 |:---:|:---:|:---:|
-| 小费 |  |  |
-| 大卫 |  |  |
-|  |  |  |
-|  |  |  |
+| 小费 | xiǎofèi | tip; gratuity |
+| 大卫 | Dàwèi | Dave; David |
+| 什么 | shénme | what |
 
 **story**:
 
